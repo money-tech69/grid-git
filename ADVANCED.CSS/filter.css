@@ -1,0 +1,42 @@
+.details{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.item{
+    display: flex;
+    flex-direction: column;
+    flex-basis: 30%;
+    min-width:200px;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-top: 2px dotted black;
+}
+.blur{
+  
+    filter: blur(24px);
+}
+.brightness{
+    filter: brightness(98%);
+}
+.grayscale{
+    filter: grayscale(87%);
+}
+.opacity{
+    filter: opacity(0.3);
+}
+.hue-rotate{
+    filter: hue-rotate(180deg);
+}
+.sepia{
+    filter: sepia(70%);
+}
+.invert{
+    filter: invert(12%);
+}
+.contract{
+    filter: contrast(40%);
+}
+.saturate{
+    filter: saturate(20%);
+}

@@ -1,0 +1,50 @@
+#container{
+    display: grid;
+    grid-template-columns:1fr 3fr 1fr;
+     grid-template-rows: 10vh 80vh 10vh; 
+
+   
+    
+}
+  main{
+    display: grid;
+    grid-auto-flow: column;
+     grid-template-columns:1fr 3fr 1fr; 
+    grid-column: 1 / span3;
+
+
+
+
+
+  }
+
+
+
+
+
+
+
+header{ 
+    justify-items: center;
+     grid-column: 1 /span3; 
+    background-color: aquamarine;
+}
+nav{
+
+    justify-items: center;
+    background-color: blueviolet;
+}
+article{
+   
+    justify-items: center;
+    background-color: chocolate;
+}
+aside{
+    justify-items: center;
+    background-color: brown;
+}
+footer{
+    justify-items: center;
+    grid-column: 1 /span3; 
+    background-color: crimson;
+}

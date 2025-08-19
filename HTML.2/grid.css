@@ -1,0 +1,28 @@
+*{
+    box-sizing: border-box;
+}
+#container{
+    height:80vh;
+    display: grid;
+    border: 5px solid rgb(231, 169, 169);
+     padding:1rem; 
+    border-radius: 3rem;
+    grid-template-columns:1fr ;
+     padding: 12px; 
+    grid-auto-flow:row;
+     align-content: space-around; 
+  justify-items:center;
+
+   
+    
+}
+
+.text{
+     display: flex; 
+    background:linear-gradient(to right, #4facfe,#00f2fe);
+    margin: 2px;
+     justify-content: center; 
+    
+    
+
+}

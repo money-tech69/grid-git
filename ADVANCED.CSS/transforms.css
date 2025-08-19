@@ -1,0 +1,133 @@
+    body{
+       background-color:#f0f0f0;
+   }  
+      
+      /* idher se translate ka use hua hai  */
+#circle{
+    background-color: blueviolet;
+    border:3px solid blue ;
+    border-radius:90px;
+    height: 5rem;
+    width: 5rem;
+    margin-bottom:15px;
+      
+}
+#circle:hover{
+  transform: translateX(30rem) translateY(7rem); 
+       
+   
+   border:3px solid blue;
+   border-radius:12px;
+   background-color: brown;
+
+}
+
+              /* idher se rotate ka use hua hai  */
+
+ #rectangle{
+    margin-left: 5rem;
+    background-color: cadetblue;
+    border: 1px solid black;
+    border-radius: 8px;
+    height: 7rem;
+    width: 7rem;
+    transform: rotateZ(150deg);
+    margin-bottom: 3rem;
+ }
+ #rectangle:active{
+    transform: rotateX(180deg);
+    background-color:yellow;
+ }
+                /* idher se scale ka use hua hai  */
+ .diamond{
+    background-color: chartreuse;
+    height: 4rem;
+    width: 4rem;
+    border: 2px solid black;
+    border-radius: 12px;
+   margin-left:3rem;
+    margin-bottom: 3rem;
+    
+ }
+                       /* idher se scale ka use hua hai    */
+ .diamond:hover{
+    transform: scale(2);
+    background-color: rgb(189, 135, 239);
+    border-radius: 12rem;
+ }
+ 
+           /* idher se skew ka use hua hai    */
+ .skew{
+    background-color: darkgoldenrod;
+    height: 7rem;
+    width: 7rem;
+    border: 1px solid black;
+    border-radius: 1rem;
+    margin-left: 4rem;
+    margin-bottom: 3rem;
+
+ }
+ .skew:hover{
+    transform:skewX(20deg);
+    background-color:darkmagenta;
+    border: 9px solid black;
+    border-radius: 2rem;
+    
+ }
+                  /* idher se matrix ka use hua hai    */
+ .matrix{
+    height: 5rem;
+    width:6rem;
+    background-color: rgb(171, 205, 35);
+     transform: matrix(1,1,1,0,1,1);
+     margin-left: 4rem;
+     
+ }
+               /* idher se 3d ka use hua hai  */
+ #body{
+   margin: 0%;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height: 100vh;
+  
+ }
+ .container{
+   perspective:1000px;
+ }
+ .card{
+   width: 300px;
+   height: 200px;
+       position: relative;   
+   transform-style: preserve-3d;
+   transition:transform 0.6s ease;
+ }
+ .card:hover{
+   transform: rotatey(180deg);
+ }
+.cardface{
+   width:100%;
+   height:100%;
+    position: absolute; 
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   color: white;
+   backface-visibility: hidden;
+   font-size: 40px;
+   font-weight: bold;
+   border-radius: 10px;
+}
+.cardfont{
+   background-color: rgb(249, 4, 4);
+   
+}
+.cardback{
+   background-color: blue;
+   transform: rotatey(180deg);
+}
+
+
+
+
+

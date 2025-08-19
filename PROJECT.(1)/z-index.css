@@ -1,0 +1,42 @@
+body{
+   padding: 0%;
+   margin: 0%;
+}
+.container{
+    
+     border: 7px solid rgb(235, 229, 229);
+    border-radius: 15px;
+    width:18.2%;
+    height: 183px; 
+   position: relative;
+   left: 35%;
+   top: 130px;
+   box-shadow: red blue;
+}
+p{
+    border: 3px solid white;
+    width: 7%;
+   border-radius: 10px;
+   background-color: azure;
+   position: relative;
+   left: 36%;
+   bottom: 62px;
+   z-index: 3;
+   
+}
+h2{
+  
+ font-style: italic;
+ border: 6px solid chocolate;
+ border-radius: 10px;
+ position:sticky;
+ top:10px;
+ background-color: blueviolet;
+ color: chartreuse;
+ text-align: center;
+}
+h1{
+   padding-top:0px;
+   padding-left: 0%;
+   padding-right: 0%;
+}

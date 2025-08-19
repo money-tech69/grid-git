@@ -1,0 +1,87 @@
+.progress{
+    background-color: beige;
+    border: 2px solid #c5c5c5;
+    border-radius:8px;
+    overflow: hidden;
+    height: 20px;
+}
+.progressbar{
+  background-color: blue;
+  height: 100%;
+  overflow: hidden;
+  text-align: center;
+  width: 80%;
+
+
+
+}
+
+h1::before{
+    content:"my name is " ;
+    color: rgb(230, 46, 83);
+    font-size: large;
+}
+h1::after{
+    content:"...." ;
+    color: rgb(15, 224, 220);
+    font-size: large;
+}
+
+body{
+    background-color: white;
+}
+ h1{
+    color: chartreuse;
+} 
+input:focus{
+        outline: 10px green;
+       
+}
+
+.hover{
+    border: 7px solid black;
+    border-radius: 12px;
+    width: 70px;
+    height: 70px;
+  margin: 19px;
+}
+.hover:hover{
+       background-color: aquamarine;
+      
+}
+button:active{
+    background-color: blue;
+}
+
+li:first-child{
+    color: blue;
+    font-size: xx-large;
+}
+ul{
+    list-style-type:square;
+   
+}
+ li:last-child{
+    color: brown;
+    font-size: 3em;
+ }
+ h2:nth-last-child(even){
+    color: cornflowerblue;
+    font-size:2rem;
+
+ }
+ .subject{
+    display: flex;
+    justify-content: center;
+    gap: 4em;
+ }
+h2:nth-last-child(odd){
+    color: blueviolet;
+    font-size:1rem;
+}
+
+
+
+
+
+

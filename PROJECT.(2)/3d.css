@@ -1,0 +1,87 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    background-image: url(https://img.freepik.com/free-photo/abstract-extruded-voronoi-blocks-background-minimal-light-clean-corporate-wall-3d-geometric-surface-illustration-polygonal-elements-displacement_1217-2503.jpg?semt=ais_hybrid&w=740);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+#container{
+    perspective: 1000px;
+}
+.card{
+    position: relative;
+    width:500px;
+    height:500px;
+    transform-style: preserve-3d;
+    transition: transform 0.3s ease;
+    
+}
+.card:hover{
+    transform: rotatey(180deg);
+    
+}
+.face{
+    
+    width: 100%;
+    height: 100%;
+    position:absolute;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+      border: 6px solid rgb(54, 71, 74) ;  
+    border-radius: 10px ;
+    box-shadow: 2px 2px 4px 3px rgb(134, 123, 123);
+  
+}
+
+.font{
+    color: rgb(135, 118, 200);
+    font-weight: bold;
+    font-size: xx-large;
+    text-transform: uppercase;
+     text-shadow:4px 5px 2px rgb(228, 194, 194);
+    text-decoration:underline gray;
+    font-style: italic;
+     background-color: rgb(236, 241, 241);
+}
+
+
+
+.back{
+  
+    transform: rotateY(180deg);
+     
+     
+}
+@media screen and (max-width:768px){
+    .container{
+        height: 100vh;
+        width: 100vw;
+    }
+    .face{
+        box-shadow: 2px 2px 4px 5px rgb(134, 123, 123);
+    }
+    .card{
+        width: 400px;
+        height: 400px;
+    }
+    .font{
+        font-size: 17px;
+    }
+    body{
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+         background-position:50%; 
+        background-size: cover;
+        background-image: url(https://wallpaperset.com/w/full/2/4/5/221369.jpg);
+    }
+   
+    
+  
+}
+

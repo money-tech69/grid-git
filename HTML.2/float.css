@@ -1,0 +1,10 @@
+span{
+    width: 100px;
+    height: 100px;
+    float:right
+    ;
+    border: 2px solid red ;
+}
+.parent{
+     clear: left; 
+}

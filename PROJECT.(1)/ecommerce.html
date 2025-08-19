@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="ecommerce.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manufacturing+Consent&family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <div class="header">
+       <div class="container">
+ <div class="nav">
+        <h2>Luxurycars.com</h2>
+          <a href="./ecommerce.html">home</a>
+          <a href="./part-2.html">products</a>
+       <a href="">about</a>
+       <a href="">contact</a>
+         <a href=""><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACUCAMAAAAj+tKkAAAAYFBMVEX///8AAADLy8uFhYViYmLX19cfHx/z8/Ourq6YmJj7+/v4+Pji4uLv7+/p6ekrKyugoKCRkZFra2t4eHhGRkYxMTETExMmJia2trY7OztQUFCnp6dYWFjDw8PR0dEZGRm2mOwuAAAFNElEQVR4nO2c65aqOBCFTyFIc1dA5Ka+/1tOxXbNGbsTTXakdM3i+9OrmyBbqCS1K6H//FlZWVlZWVn5n5BmRRQwUZGl79bymziY6iPdONZTEL9b0R1FMnd0RzcnxbtV/Uu++RZVjXPdNPU8Vt+/b/J3K7uSTlc91aaP4mvspXHUbw7Xv00fEIx5qKS0px8xFwej+nv49psYKBljoD00q2NnaUX39BfWYOoO8U71ll5W0T1frODw4B5FKhS/5PT8RD3f8WGU5SoStQEgQc7dt3rST1O+h9W7ekpLNDy9dsmtWgk1v5nsnp6Kg2l5Nb+JKssL8xepoqXVaOD5bbaaKFIeDzdLq/lNyUPcya7piROJclk1GvgG1rZt6zfcwmxwGN+4nwzSaQM/tq1966N1OLyMPdF+qdavIK6dZjB+xrWsBygPFpPIX/KBDrL9OOdc1OGWxJzVyk7IJ6LGpX1DJNtLeseRjUdN2cSVM9XEpX0inbeuAn1ZBfqyCvTlUwRmsZ6MfcbedFDXntOZyfhhuL6yCfXUynEajmnh9LatDccaPI3YkQg7WCBHTrfV0hmPuLbvHKP5p8BdpCVR9VP9IR2qBpvoD+18BO6NafPrenHg4wY2MgJxS7oxFkhfJ/DsITBjZ2QoqrxOYMR+Ch0JYymBqOFjq7M1WJ3XCcy3TvbrjmI2FkdfKLCiGV2TKkaj+X2hwIFGVGA5UKudJ7NezcWTdWxnk5qLe237sqUBnYzzg0Fg/T2HNpbfvGi+22vLdSzwgHr6vNOHh1o7HPie2A5gD9tzoHeoQB4BQo1AtfqQ5GXSWZYzcqJLUuaJfj2iCI1jmY1A3RDVs271s7GsFvS3Mkmobf9gsLUR2GgCe7plcDvLaX7/t71mVSBr/ARqKrc8xMzqZ2PpM75ud3DWtk89BBoSDRWD+7LkmLKOQUrKcm9YEzOnTE85GfopX4ouW7devFXrttqI2OCVud7wkdltHLSdQ+PwNg5qR+o9XpmbjPNZX7dt6OB1prBta4OMBF/K25kNV5bnTkncg/YPrvKMvUi94gs3JR8v0Haq8KN3rMf/h1qkNH9yWJX8wSiywnbqaARPHagT2JZz7mgAT63oIrCUH12oAk/tjKbulbCt68BTiY4CK4DlkQg8ldMPgTXUuPIR6FGetSWDBWZyArHLFAT3fyfY72HOvRTadNWiu2o4VUeHeCdGdDU+upmjpZlR13TGZ3EnanSjq0ea4QScNHkkak7AaecktF1oj7omryUWBxLUNclYEg9T8vECPWoSTpgqLE9phLZoB+ho0Qi9KXAGBaYetVknVKUZ2UD68QKzEM3THOG8M0Qy1niWEzgj3qcY5QRCi2FlSxeRjbHxxbCg9YS8pa2MwC21SEodHaiVEdjSARkuoopGAdfJw8WIvc5xPmK93xkez47IlBVc8N0OTmQ1XZBJP+i0C2GvJ22oQwSqLEhGIJjXwWmaM6DAXsiSXE0JYuu+fDb2ObHDvMUk9joceCXwewGAzwqMDIAeEyj3hoXrux83Pl6gzEqdAiujsWeCZkgAnvUB15TOWI4BwHmT3Wusd6RgGgmgUmNA4OD05pwP+YC8+pkdJQUe3TPPrMO8FgD7x85dYAy6VQDlwN3tWQz6fQBVw4AEjlICoTuYVZLDDLKs2kgmrEgFs5fZEfC9JwBJS1ToSvRj1Yex7hip3cX9whKLXu1fBoNd/TMPGsPNgoTXfzwEe5+gXf6VMKLWI6srd8PS8oadX0/MymBRSpH61MrKysrKygrMP5hnP7m08XS5AAAAAElFTkSuQmCC" width="30px"></a>
+    </div>
+                              <!-- header -->
+                     
+  
+
+       <div class="headercontainer">
+    
+ <div class="heading">
+    <h1>Collection of premium cars</h1>
+    <p>A luxury car is a passenger automobile providing superior comfort levels,<br> features, and equipment. More expensive materials and surface<br> finishes are used, and buyers expect a correspondingly high build quality</p>
+</div>
+    
+ <div class="heading">
+       <img src="https://t3.ftcdn.net/jpg/06/50/57/76/360_F_650577635_GesSMihkw3BjAVXDAKcLeaC8Ec8yUbTq.jpg">
+    
+                </div>
+
+
+
+          </div>
+    </div>
+ </div>
+
+                                             <!-- luxury car -->
+
+            <div class="luxury">
+    <div class="feature">
+                <img src="https://img.autocarindia.com/News/20240507030823_Luxury%20Cars%20Web.002.jpeg?w=700&c=0" >
+                <img src="https://hips.hearstapps.com/hmg-prod/images/jaguar-type-00-concept-exterior-115-674dc6237d30b.jpg" >
+                <img src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291503970/front-left-side-47.jpg" >
+              </div>
+            </div>
+                  <!-- products rate and details -->
+      <div class="products">
+        <h2>products details</h2>
+        <div class="underline">
+          <div class="line">
+          </div>
+        </div>
+
+        <div class="details">
+          <div class="item">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk7OzzDndczRUbOzAFn0CGLDffCY9cGViURg&s" alt="image" height="156px">
+             <span class="itemname"> the Land Rover Defender</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+             <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$340.0</del>&nbsp;&nbsp;$50.55</span>
+          </div>
+            <div class="item">
+            <img src="https://images.hindustantimes.com/auto/img/2024/12/10/600x338/Mercedes_G-Class_electric_1720591625231_1733826912567.jpg">
+             <span class="itemname">Mercedes electric G-Class </span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$890.0</del>&nbsp;&nbsp;$440.09</span>
+          </div>
+           <div class="item">
+            <img src="https://acko-cms.ackoassets.com/Rolls_Royce_Cullinan_Series_II_8f88cb1721.jpg" alt="image">
+             <span class="itemname">Rolls-Royce Cullinan Facelift</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$678.0</del>&nbsp;&nbsp;$350.17</span>
+          </div>
+           <div class="item">
+            <img src="https://motorillustrated.com/wp-content/uploads/2023/02/01-BUGATTI_Chiron-Profilee_auction.jpg" height="149px">
+             <span class="itemname">Bugatti Chiron</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$3400.0</del>&nbsp;&nbsp;$436.57</span>
+          </div>
+            <div class="item">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2020_Audi_R8_V10_5.2_Front.jpg/1200px-2020_Audi_R8_V10_5.2_Front.jpg" alt="image" height="149px">
+             <span class="itemname">Audi R8</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+            <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+            <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+            <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$778.0</del>&nbsp;&nbsp;$650.55</span>
+          </div>
+           <div class="item">
+            <img src="https://images.hindustantimes.com/auto/img/2024/06/09/600x338/Thar_Earth_Edition_1_1709034072547_1717905404568.jpg" alt="image">
+             <span class="itemname">Mahindra Thar</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$249.99</del>&nbsp;&nbsp;$120.55</span>
+          </div>
+                  </div>
+                        </div>
+                        
+                        <!-- sale wali list hai  -->
+
+               <div class="product">
+                 <span class="span">
+                   <img src="https://t4.ftcdn.net/jpg/03/92/87/67/360_F_392876767_j9p1erH9MlHPmFTN3YglG51b68q2CCBl.jpg" width="150px" height="180px"  >
+           </span>
+        <h2>Luxury Finds at Unbeatable Prices </h2>
+     
+        <div class="underline">
+          <div class="line">
+          </div>
+        </div>
+          
+        <div class="details">
+          <div class="item">
+            <img src=https://www.kun-elite.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-09-at-12.34.41.jpeg alt="image" height="156px">
+             <span class="itemname">BMW 3 series</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$999.0</del>&nbsp;&nbsp;$499.5</span>
+          </div>
+            <div class="item">
+            <img src="https://audigurugram.in/wp-content/uploads/2025/02/Q7.jpg">
+             <span class="itemname">audiQ7</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+            <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+            <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$789.87</del>&nbsp;&nbsp;$394.93</span>
+          </div>
+           <div class="item">
+            <img src="https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner/10904/1749725488185/front-left-side-47.jpg" alt="image">
+             <span class="itemname">Toyota</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+             <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+             <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$876.0</del>&nbsp;&nbsp;$438.0</span>
+          </div>
+           <div class="item">
+            <img src="https://caronphone.com/_next/image?url=https%3A%2F%2Fstatic.caronphone.com%2Fpublic%2Fbrands%2F24%2F278%2F278.webp&w=3840&q=75" height="149px">
+             <span class="itemname">Mercedes-Benz</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$9870.0</del>&nbsp;&nbsp;$4935.0</span>
+          </div>
+            <div class="item">
+            <img src="https://cars.tatamotors.com/content/dam/tml/pv/products/tiago/year-2025/ice/promoting-vc/lifestyle/lifestyle-02.jpg" alt="image" height="149px">
+             <span class="itemname">Tata Motors Cars - Sedans, Hatchbacks, SUVs</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+            <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+            <img src="https://images.all-free-download.com/images/graphiclarge/star_empty_98411.jpg" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$657.78</del>&nbsp;&nbsp;$328.89</span>
+          </div>
+           <div class="item">
+            <img src="https://media.architecturaldigest.com/photos/66a914f1a958d12e0cc94a8e/16:9/w_1280,c_limit/DSC_5903.jpg" alt="image">
+             <span class="itemname">Lamborghini Revuelto</span>
+             <div class="star">
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+              
+             </div>
+              <span class="itemrate"><del>$599.99</del>&nbsp;&nbsp;$299.5</span>
+          </div>
+                  </div>
+                    </div>
+                         <!-- banner hai idher se  -->
+                         <div class="banner">
+                          <div class="smart">
+                            <div class="car photo">
+                              <img src="https://media.istockphoto.com/id/174860711/photo/yellow-supercar.jpg?s=612x612&w=0&k=20&c=E-f2t9TI3PJzlEzocE_VpIJ64w51rs6Q6c8SemIOgIg=" >
+                            </div>
+                            <div class="carcontect">
+                              exclusively available on store
+                               <h1 class="carname">yellow-supercar</h1>
+                             <span class="cartittle">Full Speed, No Breaks: Supercars </span><br><br>
+                             <button class="button">Buy now →</button>
+                            </div>
+                             </div>
+                         </div> 
+                            <!-- owner name of premiun car -->
+                       <div class="owner">
+                       
+                        <div class="name">
+                          <div class="id">
+                            <p class="cards">BMW, short for Bayerische Motoren Werke AG,<br> was officially established on March 7, 1916, in Munich. </p>
+                          <div class="rating">
+                            <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+                          </div>
+                          <div >
+                            <img src="https://mediapool.bmwgroup.com/cache/P9/201907/P90360275/P90360275-oliver-zipse-member-of-the-board-of-management-of-bmw-ag-production-as-of-16-august-2019-chairman-of-600px.jpg" width="50px" height="50px">
+                          </div>
+                          <div>
+                             <h2> Stefan Quandt</h2>
+                          </div>
+                         
+                          </div>
+                       
+                          <div class="id">
+
+                            <p class="cards">Tesla was founded on July 1, 2003 by Martin Eberhard and Marc Tarpenning, who envisioned a stylish ,<br> high-performance electric car company </p>
+                          <div class="rating">
+                            <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+             <img src="https://png.pngtree.com/png-vector/20231019/ourmid/pngtree-one-stars-rating-png-png-image_10262742.png" width="15" height="16" >
+                          </div>
+                          <div >
+                            <img src="https://www.theglobeandmail.com/resizer/v2/TXMKVVKGZVJ5LN6YE3JYOR6XXY.JPG?auth=a323f278b816ae7d363a6d6f3ff4d6de893e2c313194cb93803224a813dea2cf&width=600&height=400&quality=80&smart=true" width="50px" height="50px">
+                          </div>
+                          <div>
+                             <h2>Elon Musk</h2>
+                          </div>
+                           </div>
+                            </div>
+                            </div>
+                          </div>
+                       </div>
+       <!-- brands name of premium Cars -->
+       <div class="tittle">
+        <div class="permium">
+         <img src="https://www.carlogos.org/car-logos/tesla-logo.png" width="70px" height="70px">
+         <img src="https://www.carlogos.org/car-logos/porsche-logo.png" width="70px" height="70px">
+         <img src="https://www.carlogos.org/car-logos/ferrari-logo.png"  width="70px" height="70px">
+          <img src="https://www.carlogos.org/car-logos/land-rover-logo.png" width="70px" height="70px" >
+           <img src="https://www.carlogos.org/car-logos/bugatti-logo.png"  width="70px" height="70px">
+
+
+
+        </div>
+       </div>  
+           <!-- footer start hai idher se  -->
+       <div class="form">
+        <div class="about">
+      Search & apply
+        </div>
+        <div class="footer">
+          <div class="footername">
+            <h3>download our app</h3>
+            <p>"Can you book luxury cars from here ?"</p>
+            <div class="store">
+              <a href="https://www.apple.com/in/store?afid=p240%7Cgo~cmp-11116556120~adg-109516736059~ad-741425127739_kwd-12522920~dev-c~ext-~prd-~mca-~nt-search&cid=aos-in-kwgo-brand--"><img src="https://www.svgrepo.com/show/303128/download-on-the-app-store-apple-logo.svg " width="90px" height="90px" ></a>
+              <a href="https://play.google.com/store/games?hl=en"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/640px-Google_Play_Store_badge_EN.svg.png" width="90px" height="27px"></a>
+            </div>
+          </div>
+          <div class="footername">
+            <h3 class="links">USEFUL LINKS</h3>
+            <a href="https://www.bmw.com/en/index.html">BMW</a>
+            <a href="https://auto.mahindra.com/suv/thar/THRN.html">MAHINDRA</a>
+            <a href="https://www.lamborghini.com/en-en#val-ht">LAMBORGHINI</a>
+              <a href="https://www.landrover.in/defender/index.html">DEFENDER</a>
+                <a href="https://www.rolls-roycemotorcars.com/en_GB/home.html">ROLLS-ROYCE</a>
+          </div>
+          <div class="footername">
+             <h3 class="links">CONTECT US...</h3>
+              <h1>Delhi . 088885 88886</h1>
+               <h1>Lucknow · 090050 05959</h1>
+               <h1>Nodia · 082857 28233</h1>
+               <h1>West Bengal · 080135 32570</h1>
+            
+            </div>
+          </div>
+           
+           
+
+        </div>
+       </div>          
+
+
+
+</body>
+</html>

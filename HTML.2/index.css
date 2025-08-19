@@ -1,0 +1,72 @@
+p{
+    background-color: rgb(0, 255, 110);color: blueviolet;
+}
+/*it is the my first externals css */
+div{
+    color: blue;
+  background-color: aqua;
+    font-size: large;
+}
+#mainid{
+    background-color: pink;
+    font-style: italic;
+}
+.divgroup{
+    font-weight: bold;
+    color: darkgrey;
+    background-color: darkviolet;
+}
+
+h1,p{
+    color: cornflowerblue;
+    font-size: medium;
+    margin: 12px;
+    border: 2px solid black;
+    border-radius: 20%;
+
+
+} 
+table{
+   font-size: medium;
+   color: aqua;
+
+}
+body{
+    background-image:url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQArWvRK7FBFWDv9_c0MUYQuwqiBpv30MK7ng&s);
+    background-repeat:no-repeat;
+    background-size: cover;
+}
+.child{
+    font-size: 1em;
+}
+.parent{
+   font-size: 23px;
+}
+h3{
+  border:14px;
+  border-color: rgb(228, 228, 16);
+  border-style: dashed;
+  border-radius: 24px;
+
+ color: blueviolet;
+ font-size: xx-large; 
+ letter-spacing: 5px;
+word-spacing: 6px;
+}
+#yoyo{
+   background-color: aliceblue;
+    font-size: 34px;
+    text-decoration:overline red 23px dotted;
+ 
+}
+h4{
+    border:10px solid red;
+    box-sizing: content-box;
+    padding: 10px;
+    width: 60px;
+}
+.outline{
+    outline: 11px;
+    outline-style: dashed;
+    outline-color: brown;
+}

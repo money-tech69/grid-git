@@ -1,0 +1,23 @@
+ td{
+    padding: 30px;
+    width: 100px; 
+    text-align: center;
+    vertical-align:middle;
+font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+text-shadow: 3px 2px 4px red,2px 3px 4px yellow; }
+
+table > tbody > tr:nth-child(odd){
+    background-color: rgb(158, 147, 190);}
+    table > tbody > tr:nth-child(even){
+    background-color:skyblue;
+}
+
+th{
+    background-color: rgb(18, 220, 75);
+}
+table{
+   border-collapse: collapse;
+}
+
+
